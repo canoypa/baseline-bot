@@ -15,8 +15,8 @@ importers:
         specifier: ^4.12.12
         version: 4.12.12
       valibot:
-        specifier: ^0.42.1
-        version: 0.42.1(typescript@5.6.2)
+        specifier: ^1.0.0
+        version: 1.6.0(typescript@5.6.2)
     devDependencies:
       '@biomejs/biome':
         specifier: ^1.9.1
@@ -1104,8 +1104,8 @@ packages:
   unenv@2.0.0-rc.24:
     resolution: {integrity: sha512-i7qRCmY42zmCwnYlh9H2SvLEypEFGye5iRmEMKjcGi7zk9UquigRjFtTLz0TYqr0ZGLZhaMHl/foy1bZR+Cwlw==}
 
-  valibot@0.42.1:
-    resolution: {integrity: sha512-3keXV29Ar5b//Hqi4MbSdV7lfVp6zuYLZuA9V1PvQUsXqogr+u5lvLPLk3A4f74VUXDnf/JfWMN6sB+koJ/FFw==}
+  valibot@1.6.0:
+    resolution: {integrity: sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==}
     peerDependencies:
       typescript: '>=5'
     peerDependenciesMeta:
@@ -2020,7 +2020,7 @@ snapshots:
     dependencies:
       pathe: 2.0.3
 
-  valibot@0.42.1(typescript@5.6.2):
+  valibot@1.6.0(typescript@5.6.2):
     optionalDependencies:
       typescript: 5.6.2
 
