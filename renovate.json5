@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>canoypa/renovate-config", "customManagers:githubActionsVersions"],
+  "packageRules": [
+    {
+      "description": "patch と digest の更新をまとめて自動マージ",
+      "matchUpdateTypes": ["patch", "digest"],
+      "groupName": "patch and digest updates",
+      "automerge": true
+    },
+    {
+      "description": "minor の更新を 1 つの PR にまとめる",
+      "matchUpdateTypes": ["minor"],
+      "groupName": "minor dependencies"
+    }
+  ]
+}
