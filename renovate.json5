@@ -4,6 +4,9 @@
   "vulnerabilityAlerts": {
     "groupName": "security updates"
   },
+  "lockFileMaintenance": {
+    "schedule": ["at any time"]
+  },
   "packageRules": [
     {
       "description": "patch と digest の更新をまとめて自動マージ",
