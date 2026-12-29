@@ -1,5 +1,5 @@
 {
-  "packageManager": "pnpm@10.34.10+sha512.d3f54fd81d194586d220d5aeb3989e627aa3cd0ad8a26162bae2a4a6e0a4178d5e99056d8d33f63034b0633da942c7f59f843baba3716a9837a826c9aaa01e4a",
+  "packageManager": "pnpm@9.12.2+sha512.22721b3a11f81661ae1ec68ce1a7b879425a1ca5b991c975b074ac220b187ce56c708fe5db69f4c962c989452eee76c82877f4ee80f474cebd61ee13461b6228",
   "scripts": {
     "dev": "wrangler dev --test-scheduled src/index.ts",
     "deploy": "wrangler deploy --minify src/index.ts --env production"
