@@ -1,9 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>canoypa/renovate-config", "customManagers:githubActionsVersions"],
-  "vulnerabilityAlerts": {
-    "groupName": "security updates"
-  },
   "packageRules": [
     {
       "description": "patch と digest の更新をまとめて自動マージ",
