@@ -6,7 +6,7 @@
   },
   "dependencies": {
     "fuse.js": "^7.0.0",
-    "hono": "^4.12.12",
+    "hono": "^5.0.0",
     "valibot": "^1.0.0"
   },
   "devDependencies": {
